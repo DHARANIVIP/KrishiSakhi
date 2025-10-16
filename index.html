@@ -251,5 +251,40 @@
     </footer>
 
     <script src="app.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+    <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+	webhookUrl: 'https://vvv.app.n8n.cloud/webhook/759167f0-c087-4dc9-af64-af471bd614e9/chat',
+	webhookConfig: {
+		method: 'POST',
+		headers: {}
+	},
+	target: '#n8n-chat',
+	mode: 'window',
+	chatInputKey: 'chatInput',
+	chatSessionKey: 'sessionId',
+	loadPreviousSession: true,
+	metadata: {},
+	showWelcomeScreen: false,
+	defaultLanguage: 'en',
+	initialMessages: [
+		'Hi there! 👋',
+		'My name is Dharani. How can I assist you today?'
+	],
+	i18n: {
+		en: {
+			title: 'KRISHI SAKHI ASSITANT 🌱',
+			subtitle: "Start a  FARMER BOT 🌾. We're here to help you 24/7.",
+			footer: '',
+			getStarted: 'New Conversation',
+			inputPlaceholder: 'Type your question..',
+		},
+	},
+	enableStreaming: false,
+});
+</script>
 </body>
+
 </html>
